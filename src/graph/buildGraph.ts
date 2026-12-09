@@ -49,14 +49,12 @@ export function buildGraph(): Graph {
     adjacency.get(nodeKey(from))!.push(edge);
   };
 
-  // One node per (station, line) pair.
   for (const line of LINES) {
     for (const stationId of line.stationIds) {
       addNode({ stationId, lineId: line.id });
     }
   }
 
-  // Ride edges, both directions.
   for (const line of LINES) {
     for (let i = 0; i < line.stationIds.length - 1; i += 1) {
       const a: Node = { stationId: line.stationIds[i], lineId: line.id };
@@ -67,7 +65,6 @@ export function buildGraph(): Graph {
     }
   }
 
-  // Transfer edges between the two line-specific nodes of an interchange.
   for (const transfer of TRANSFERS) {
     const [lineA, lineB] = transfer.between;
     const a: Node = { stationId: transfer.stationId, lineId: lineA };

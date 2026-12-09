@@ -31,7 +31,6 @@ export default function App() {
       }
 
       if (!destinationId) {
-        // Tapping the origin again clears it, so a misclick is one tap to undo.
         if (stationId === originId) setOriginId('');
         else setDestinationId(stationId);
         return;

@@ -16,7 +16,6 @@ import type { Station } from '../types';
  * without dipping through them, as it did before L3 was extended to Zaragoza.
  */
 export const STATIONS: Station[] = [
-  // --- Línea 1, the north-west diagonal --------------------------------
   { id: 'talleres', name: 'Talleres', x: 105, y: 125, labelSide: 'above' },
   { id: 'san-bernabe', name: 'San Bernabé', x: 150, y: 170, labelSide: 'left' },
   { id: 'unidad-modelo', name: 'Unidad Modelo', x: 195, y: 215, labelSide: 'left' },
@@ -29,10 +28,8 @@ export const STATIONS: Station[] = [
   { id: 'edison', name: 'Edison', x: 510, y: 530, labelSide: 'left' },
   { id: 'central', name: 'Central', x: 555, y: 575, labelSide: 'left' },
 
-  // --- The interchange at the centre -----------------------------------
   { id: 'cuauhtemoc', name: 'Cuauhtémoc', x: 600, y: 620, labelSide: 'right', underground: true },
 
-  // --- Línea 1, the eastern arm ----------------------------------------
   // The eastern arm settles into a long, shallow descent. The names sit in a
   // staggered row under it, which needs an even 25-unit drop per hop: any
   // tighter and consecutive names run into each other.
@@ -49,7 +46,6 @@ export const STATIONS: Station[] = [
   { id: 'lerdo-de-tejada', name: 'Lerdo de Tejada', x: 1081, y: 860, labelSide: 'below-far' },
   { id: 'exposicion', name: 'Exposición', x: 1165, y: 885, labelSide: 'below-far' },
 
-  // --- Línea 2, the spine ----------------------------------------------
   { id: 'sendero', name: 'Sendero', x: 600, y: 60, labelSide: 'right' },
   { id: 'santiago-tapia', name: 'Santiago Tapia', x: 600, y: 132, labelSide: 'right' },
   { id: 'san-nicolas', name: 'San Nicolás', x: 600, y: 204, labelSide: 'right' },
@@ -72,7 +68,6 @@ export const STATIONS: Station[] = [
     underground: true,
   },
 
-  // --- Línea 3, climbing north-east ------------------------------------
   // The tail climbs at a true 45°, and a name set *under* a marker is crossed
   // by the track whenever the run into that marker comes from below-left: the
   // track is still inside the name's band by the time it reaches the first

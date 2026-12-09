@@ -104,7 +104,6 @@ function reconstruct(
   const nodeByKey = new Map<string, Node>();
   for (const node of graph.nodes) nodeByKey.set(nodeKey(node), node);
 
-  // Walk the parent chain back to an origin node.
   const rawPath: Node[] = [];
   let rideMinutes = 0;
   let transferMinutes = 0;
